@@ -6,7 +6,7 @@ using namespace std;
 
 int main()
 {
-	cout << "Hello World!" << endl;
+	cout << "Hello Beth!" << endl;
 	return 0; 
 }
 
